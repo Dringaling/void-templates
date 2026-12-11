@@ -3,7 +3,6 @@ pkgname=fcitx5-ngosen
 version=1.15.1
 revision=1
 _tagrev=1
-wrksrc="ngosen-ngosen-${version}-${_tagrev}"
 build_style=cmake
 hostmakedepends="cmake extra-cmake-modules pkg-config rust cargo python3 gettext librsvg-utils"
 makedepends="libfcitx5-devel libxcb-devel librsvg-devel"
