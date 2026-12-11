@@ -1,0 +1,16 @@
+# Template file for 'fcitx5-ngosen'
+pkgname=fcitx5-ngosen
+version=1.15.1
+revision=1
+_tagrev=1
+wrksrc="ngosen-ngosen-${version}-${_tagrev}"
+build_style=cmake
+hostmakedepends="cmake extra-cmake-modules pkg-config rust cargo python3 gettext librsvg-utils"
+makedepends="libfcitx5-devel libxcb-devel librsvg-devel"
+depends="fcitx5 hicolor-icon-theme python3-QtPy python3-dbus librsvg"
+short_desc="Vietnamese input method engine for Fcitx5 without preedit underline"
+maintainer="Dringaling <Dringaling@users.noreply.github.com>"
+license="GPL-3.0-or-later"
+homepage="https://github.com/ngosen/ngosen"
+distfiles="https://github.com/ngosen/ngosen/archive/refs/tags/ngosen-${version}-${_tagrev}.tar.gz"
+checksum="f9739fb54361f583da9d8f663c6b654eaa49345ba93cd0662949122e25c7239a"
